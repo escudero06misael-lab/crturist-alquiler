@@ -9,24 +9,26 @@
   <meta name="theme-color" content="#0A241E">
   <meta name="color-scheme" content="light">
 
-  <!-- Open Graph / redes sociales. Cuando publiques el sitio, cambia og:url y og:image por las URL absolutas definitivas. -->
+  <!-- Open Graph / redes sociales. Si algún día se usa un dominio propio,
+       actualiza aquí la URL base (también en <link rel="canonical"> y en el JSON-LD). -->
+  <link rel="canonical" href="https://escudero06misael-lab.github.io/crturist-alquiler/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_CR">
   <meta property="og:site_name" content="CRTurist Alquiler">
+  <meta property="og:url" content="https://escudero06misael-lab.github.io/crturist-alquiler/">
   <meta property="og:title" content="CRTurist Alquiler | Tu ruta por Costa Rica empieza con las llaves correctas">
   <meta property="og:description" content="Alquiler de vehículos para turistas, visitantes y locales. Volcanes, ríos, playas y lagos te esperan. Cotiza por WhatsApp.">
-  <meta property="og:image" content="assets/img/og-image.jpg">
+  <meta property="og:image" content="https://escudero06misael-lab.github.io/crturist-alquiler/assets/img/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Volcán Arenal bajo un cielo azul con nubes blancas">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="CRTurist Alquiler | Alquiler de vehículos en Costa Rica">
   <meta name="twitter:description" content="Recorre Costa Rica a tu ritmo: vehículos para turistas, visitantes y locales. Cotiza por WhatsApp.">
-  <meta name="twitter:image" content="assets/img/og-image.jpg">
+  <meta name="twitter:image" content="https://escudero06misael-lab.github.io/crturist-alquiler/assets/img/og-image.jpg">
+  <meta name="twitter:image:alt" content="Volcán Arenal bajo un cielo azul con nubes blancas">
 
   <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
-  <link rel="preload" href="assets/fonts/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/jakarta-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
 
   <script>document.documentElement.classList.add('js');</script>
@@ -38,6 +40,8 @@
     "@type": "AutoRental",
     "name": "CRTurist Alquiler",
     "description": "Alquiler de vehículos para turistas, visitantes y locales en Costa Rica.",
+    "url": "https://escudero06misael-lab.github.io/crturist-alquiler/",
+    "image": "https://escudero06misael-lab.github.io/crturist-alquiler/assets/img/og-image.jpg",
     "telephone": "+50670566511",
     "email": "crturist.carrent@gmail.com",
     "areaServed": { "@type": "Country", "name": "Costa Rica" },
@@ -542,7 +546,9 @@
     <section class="contacto" id="contacto" aria-labelledby="contact-title">
       <figure class="contacto__banner">
         <img class="contacto__banner-img" data-parallax="0.22" src="assets/img/contacto-atardecer.jpg" width="1920" height="1080" loading="lazy" decoding="async" alt="Atardecer dorado sobre la playa Esterillos en Costa Rica, con olas, reflejos en la arena y palmeras en silueta">
-        <figcaption class="contacto__banner-caption"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg> Esterillos, Puntarenas · Atardecer en el Pacífico</figcaption>
+        <figcaption class="contacto__banner-caption">
+          <span class="contacto__banner-pill"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg> Esterillos, Puntarenas · Atardecer en el Pacífico</span>
+        </figcaption>
       </figure>
 
       <div class="container contacto__wrap">
@@ -565,11 +571,11 @@
               <span class="contacto__arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"></use></svg></span>
             </a>
 
-            <a class="contacto__item" href="mailto:crturist.carrent@gmail.com?subject=Consulta%20sobre%20alquiler%20de%20veh%C3%ADculos%20%E2%80%93%20CRTurist">
+            <a class="contacto__item contacto__item--mail" href="mailto:crturist.carrent@gmail.com?subject=Consulta%20sobre%20alquiler%20de%20veh%C3%ADculos%20%E2%80%93%20CRTurist">
               <span class="contacto__icon contacto__icon--terra" aria-hidden="true"><svg class="icon"><use href="#i-mail"></use></svg></span>
               <span class="contacto__text-wrap">
                 <span class="contacto__label">Correo electrónico</span>
-                <strong class="contacto__value contacto__value--sm">crturist.carrent@gmail.com</strong>
+                <strong class="contacto__value contacto__value--sm"><span class="contacto__email-user">crturist.carrent</span><span class="contacto__email-domain">@gmail.com</span></strong>
                 <span class="contacto__hint">Envíanos tu consulta por correo</span>
               </span>
               <span class="contacto__arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"></use></svg></span>
@@ -632,8 +638,9 @@
               </a>
             </li>
             <li>
-              <a href="mailto:crturist.carrent@gmail.com">
-                <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg> crturist.carrent@gmail.com
+              <a class="footer__mail" href="mailto:crturist.carrent@gmail.com">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>
+                <span class="footer__mail-text"><span class="footer__mail-user">crturist.carrent</span><span class="footer__mail-domain">@gmail.com</span></span>
               </a>
             </li>
             <li>
@@ -674,7 +681,7 @@
 
       <div class="footer__bottom">
         <p>© <span id="year">2026</span> CRTurist Alquiler. Todos los derechos reservados.</p>
-        <p class="footer__made">Hecho con cariño en Costa Rica <span aria-hidden="true">🇨🇷</span></p>
+        <p class="footer__made">Hecho con cariño en Costa Rica <span class="cr-flag" aria-hidden="true" title="Bandera de Costa Rica"></span></p>
       </div>
     </div>
   </footer>
